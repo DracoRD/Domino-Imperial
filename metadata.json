@@ -1,0 +1,6 @@
+{
+  "name": "Dominó Imperial 3D",
+  "description": "Juego de dominó clásico multijugador online en 3D con sistema de monedas, partidas ranked, torneos eliminatorios, niveles y perfiles de jugador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
